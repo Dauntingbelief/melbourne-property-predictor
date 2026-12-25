@@ -58,3 +58,7 @@ Random forest scores can differ very slightly between computers.
 ## Data
 
 [Melbourne Housing Snapshot](https://www.kaggle.com/datasets/dansbecker/melbourne-housing-snapshot) on Kaggle, licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+## Acknowledgement
+
+The notebook and documentation were revised with assistance from [Claude Code](https://claude.com/claude-code).
