@@ -11,7 +11,7 @@ Scores are from a random 20% hold-out set (2,716 of 13,580 sales).
 | Model | MAE | RMSE | R² (log price) |
 |:---|---:|---:|---:|
 | Linear regression | $270,255 | $1,421,935 | 0.682 |
-| Random forest | $181,797 | $299,230 | 0.831 |
+| Random forest | $181,805 | $298,965 | 0.831 |
 | **XGBoost** | **$172,521** | **$281,112** | **0.853** |
 
 The models predict the logarithm of price, and R² is measured on that scale. MAE and RMSE are converted back to dollars.
@@ -44,6 +44,8 @@ cd melbourne-property-predictor
 pip install -r requirements.txt
 jupyter notebook melbourne-property-predictor.ipynb
 ```
+
+Random forest scores can differ very slightly between computers.
 
 ## Files
 
